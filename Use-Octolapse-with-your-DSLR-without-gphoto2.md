@@ -20,8 +20,10 @@ I've ordered a 8€ remote for my Sony camera. [Here's](https://smile.amazon.de/
 Just make sure the remote works with your type of camera.
 I dind't want to destroy the remote because I want to be able to use it for other photography projects too. Thats why I've soldered a little female pin to the microchip inside the remote and made it flush with the casing.
 
+![](https://github.com/aaron-gitschi/Octolapse-setup/blob/master/images/IMG_5374.JPG)
 
-
+By shorting the two pins the remote thinks you#ve pressed the shutter button and sends a signal to your camera.
+To short those two pins I've attached a relay to my raspberry Pi. 
 
 
 
