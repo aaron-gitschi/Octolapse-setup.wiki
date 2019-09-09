@@ -8,5 +8,27 @@ Sadly I couldn't get my cmaera to work with gphoto2. So I had do work around tha
 
 Here's an image of my working setup:
 
-# Step one
+![](https://github.com/aaron-gitschi/Octolapse-setup/blob/master/images/setup.jpg)
 
+# Step one - BACKUP YOUR FILES
+Trust me. In my process of trying to get the setup running I've somehow managed to destroy some important files on my Raspberry Pi. As I'm not very familiar with coding stuff I had to setup my whole Octoprint again...
+You have been warned. Lets go on.
+
+# Step two - Hardware
+In order to let the pi trigger the shutter of my camera I came up with the following solution:
+I've ordered a 8€ remote for my Sony camera. [Here's](https://smile.amazon.de/gp/product/B074FX7MFV/ref=ppx_yo_dt_b_asin_image_o03_s00?ie=UTF8&psc=1) a link to the one I've ordered.
+Just make sure the remote works with your type of camera.
+I dind't want to destroy the remote because I want to be able to use it for other photography projects too. Thats why I've soldered a little female pin to the microchip inside the remote and made it flush with the casing.
+
+
+
+
+
+
+
+
+
+Obviously the most important thing for this to work is Octolapse. So make sure you've got the latest version installed. Mine is _Octolapse 0.3.4_
+
+Next you have to configure a few things in Octolapse.
+## Camera Profile
