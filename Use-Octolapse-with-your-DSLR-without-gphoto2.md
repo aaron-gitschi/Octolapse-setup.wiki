@@ -32,6 +32,22 @@ The "output" of the relay than connects to the remote.
 
 The finished wiring should look something like this:
 
+![](https://github.com/aaron-gitschi/Octolapse-setup/blob/master/images/wiring.JPG)
+
+# Step three - Code
+
+_If you've never done anything kind of programming on a pi don't worry, me neither. Itry to explain it as understandable as possible._
+
+## Connect to your Pi via SSH
+To connect to your pi from your PC I suggest you download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+
+
+
+
+
+
+
 
 
 
