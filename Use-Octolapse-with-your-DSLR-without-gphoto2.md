@@ -24,7 +24,13 @@ I dind't want to destroy the remote because I want to be able to use it for othe
 
 By shorting the two pins the remote thinks you#ve pressed the shutter button and sends a signal to your camera.
 To short those two pins I've attached a relay to my raspberry Pi. 
+Connect the signal wire of your relay to GPIO 2, the + wire to a +5V pin on the Pi and the - wire to ground.
 
+![](https://github.com/aaron-gitschi/Octolapse-setup/blob/master/images/gpio-numbers-pi2.png)
+
+The "output" of the relay than connects to the remote.
+
+The finished wiring should look something like this:
 
 
 
