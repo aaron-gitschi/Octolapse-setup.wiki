@@ -36,7 +36,7 @@ The finished wiring should look something like this:
 
 # Step three - Create the trigger code
 
-_If you've never done anything kind of programming on a pi don't worry, me neither. Itry to explain it as understandable as possible._
+_If you've never done any kind of programming on a pi don't worry, me neither. I'll try to explain it as understandable as possible.
 
 ## Connect to your Pi via SSH
 To connect to your pi from your PC I suggest you download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
