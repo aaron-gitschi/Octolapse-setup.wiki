@@ -97,12 +97,35 @@ The camera should now take a picture. (Remember to activate the remote function 
 
 You can now close Putty and move on to step four.
 
+# Step four - Configure Octolapse
 
+Make sure you've got the latest version of Octolapse installed. Mine is _Octolapse 0.3.4_
 
-
-
-
-Obviously the most important thing for this to work is Octolapse. So make sure you've got the latest version installed. Mine is _Octolapse 0.3.4_
-
-Next you have to configure a few things in Octolapse.
 ## Camera Profile
+
+Once installed go to settings > Octolapse > Camera
+Click on "Add Profile..."
+
+Now give the profila a name and change the Camera Typ to External Camera - Script
+
+For Snapshot Acquire Script enter the following path: 
+`/home/pi/scripts/relayscript.py`
+
+This tells the Pi to execute the script we've made earlier.
+
+Now save the profile.
+
+## Printer Profile
+
+Go to settings > Octolapse > Printer
+Click on "Add Profile..." and select your slicer type. Then you just have to copy and paste your slicer settings in there.
+
+## additionally change render settings
+
+If you have an additional webcam plugged into your Pi and don't want to render a video with that do the following:
+Go to settings > Octolapse > Rendering
+Click on "Add Profile..."
+Name the Profile whatever you want.
+Uncheck "Timelapse Generation" and click save.
+
+
