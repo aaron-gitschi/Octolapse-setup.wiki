@@ -82,8 +82,20 @@ Make sure to copy the first line of code (#!/usr/bin/env python). I don't know w
 The first time.sleep command is the time your remote button is pressed. You can finetune this delay if it's to short.
 The secont time.sleep command is the amount of time the printer waits after taking the picture. Increase the time if you get blurry images.
 
+Now save the file by pressing ctrl + O and then enter.
+Press ctrl + X to close the file.
 
+The last step is to make the script executable so octoprint can start it. Copy and paste this command:
 
+`chmod +x relayscript.py`
+
+To see if everything works type the following command and press enter:
+
+`/home/pi/scripts/relayscript.py`
+
+The camera should now take a picture. (Remember to activate the remote function on your camera)
+
+You can now close Putty and move on to step four.
 
 
 
