@@ -34,15 +34,53 @@ The finished wiring should look something like this:
 
 ![](https://github.com/aaron-gitschi/Octolapse-setup/blob/master/images/wiring.JPG)
 
-# Step three - Code
+# Step three - Create the trigger code
 
 _If you've never done anything kind of programming on a pi don't worry, me neither. Itry to explain it as understandable as possible._
 
 ## Connect to your Pi via SSH
 To connect to your pi from your PC I suggest you download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
+Enter your Pi's IP address and port number. It's the same IP you use to connect to Octoprint in your browser.
+Mine looks like this:
+
+![](https://github.com/aaron-gitschi/Octolapse-setup/blob/master/images/putty.png)
+
+Now login to the Pi. Default username is "pi" and password "raspberry"
+
+Enter the following command to get into your scripts directory:
+`cd /home/pi/scripts`
+
+To create the script type:
+`nano relayscript.py`
+
+**Note: you can name your file whatever you want. Just make sure it has no spaces in it and you can remember it.**
+
+Next copy and paste the following code into the terminal (you can right click to paste stuff)
+
+```
+#!/usr/bin/env python
+
+import time
+
+import RPi.GPIO as GPIO
 
 
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(2, GPIO.OUT)
+GPIO.output(2, GPIO.LOW)
+
+time.sleep(0.5)
+
+GPIO.output(2, GPIO.HIGH)
+GPIO.cleanup()
+
+time.sleep(0.5)
+```
+
+Make sure to copy the first line of code (#!/usr/bin/env python). I don't know why but it's important...
+The first time.sleep command is the time your remote button is pressed. You can finetune this delay if it's to short.
+The secont time.sleep command is the amount of time the printer waits after taking the picture. Increase the time if you get blurry images.
 
 
 
