@@ -130,4 +130,6 @@ Click on "Add Profile..."
 Name the Profile whatever you want.
 Uncheck "Timelapse Generation" and click save.
 
-
+# That's it! You can now start shooting awesome timelapses!
+If you have any questions jsut ask them and I will try to help you.
+**Good Luck!**
