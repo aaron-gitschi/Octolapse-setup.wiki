@@ -106,7 +106,7 @@ Make sure you've got the latest version of Octolapse installed. Mine is _Octolap
 Once installed go to settings > Octolapse > Camera
 Click on "Add Profile..."
 
-Now give the profila a name and change the Camera Typ to External Camera - Script
+Now give the profile a name and change the Camera Typ to External Camera - Script
 
 For Snapshot Acquire Script enter the following path: 
 `/home/pi/scripts/relayscript.py`
@@ -114,6 +114,8 @@ For Snapshot Acquire Script enter the following path:
 This tells the Pi to execute the script we've made earlier.
 
 Now save the profile.
+
+![](https://github.com/aaron-gitschi/Octolapse-setup/blob/master/images/camera%20profile.png)
 
 ## Printer Profile
 
